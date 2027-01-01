@@ -1,0 +1,13 @@
+market,brand,model,type,cut_length,capacity_sheets,capacity_basis
+US,Swingline,ClassicCut Lite 9312,guillotine,12in,10,20lb
+US,Westcott,TrimAir 15106,guillotine,12in,30,20lb
+US,Dahle,Vantage 12e,guillotine,12in,15,not stated
+US,Dahle,507,rotary,12in,7,not stated
+US,Swingline,ClassicCut Rotary G7010008,rotary,12in,10,20lb
+US,Westcott,CarboTitanium 16719,sliding,12in,10,20lb
+UK,Cathedral,8 Sheet A4,guillotine,300mm,8,not stated
+UK,Fellowes,Fusion A4,guillotine,,10,80gsm
+UK,Dahle,502,guillotine,320mm,8,80gsm
+UK,Fellowes,Neutron A4,rotary,,10,80gsm
+UK,Dahle,508 Generation 3,rotary,460mm,6,80gsm
+UK,Fiskars,SureCut A4,sliding,,10,75gsm
